@@ -1,0 +1,389 @@
+industry_name,Total_Job_Postings
+Hospitals and Health Care,18326
+Retail,11033
+IT Services and IT Consulting,10396
+Staffing and Recruiting,9005
+Financial Services,8535
+Software Development,5091
+Manufacturing,3689
+Construction,3445
+Banking,2923
+Insurance,2673
+Pharmaceutical Manufacturing,2469
+Hospitality,2455
+Telecommunications,2433
+Real Estate,2326
+Industrial Machinery Manufacturing,2143
+Non-profit Organizations,2063
+Biotechnology Research,2005
+Accounting,1968
+Motor Vehicle Manufacturing,1951
+Food and Beverage Services,1880
+Advertising Services,1854
+Business Consulting and Services,1818
+Higher Education,1663
+Medical Equipment Manufacturing,1605
+"Technology, Information and Internet",1591
+Government Administration,1537
+Wellness and Fitness Services,1532
+Defense and Space Manufacturing,1498
+"Transportation, Logistics, Supply Chain and Storage",1432
+Food and Beverage Manufacturing,1382
+Civil Engineering,1349
+Retail Apparel and Fashion,1348
+"Appliances, Electrical, and Electronics Manufacturing",1296
+Medical Practices,1248
+Information Services,1209
+"Technology, Information and Media",1205
+Oil and Gas,1169
+Environmental Services,1152
+Law Practice,1122
+Chemical Manufacturing,1032
+Aviation and Aerospace Component Manufacturing,1018
+Utilities,1014
+Restaurants,992
+Education Administration Programs,975
+Investment Management,961
+Wholesale Building Materials,945
+Computer and Network Security,926
+Truck Transportation,924
+Legal Services,918
+Entertainment Providers,909
+Engineering Services,908
+Consumer Services,852
+Mental Health Care,832
+Human Resources Services,822
+Research Services,723
+Facilities Services,622
+Information Technology & Services,610
+Investment Banking,609
+Civic and Social Organizations,575
+Primary and Secondary Education,567
+Machinery Manufacturing,557
+Wholesale,541
+Architecture and Planning,537
+Airlines and Aviation,535
+Packaging and Containers Manufacturing,528
+Semiconductor Manufacturing,504
+Veterinary Services,492
+Security and Investigations,474
+Automation Machinery Manufacturing,474
+Marketing Services,466
+Individual and Family Services,454
+Professional Services,450
+Design Services,391
+Public Safety,386
+Computer Hardware Manufacturing,384
+Public Relations and Communications Services,349
+Services for Renewable Energy,348
+Broadcast Media Production and Distribution,340
+Travel Arrangements,322
+Health and Human Services,299
+Freight and Package Transportation,298
+E-Learning Providers,294
+Personal Care Product Manufacturing,293
+Retail Office Equipment,281
+Venture Capital and Private Equity Principals,281
+Computers and Electronics Manufacturing,275
+Wireless Services,273
+Business Content,273
+Retail Groceries,268
+Renewable Energy Semiconductor Manufacturing,262
+Retail Luxury Goods and Jewelry,254
+Education,253
+Mining,236
+Warehousing and Storage,228
+Sporting Goods Manufacturing,223
+Book and Periodical Publishing,200
+Plastics Manufacturing,197
+Media Production,194
+Internet Marketplace Platforms,190
+Furniture and Home Furnishings Manufacturing,187
+Events Services,186
+Education Management,185
+Building Construction,181
+Public Health,174
+Government Relations Services,173
+Spectator Sports,172
+Capital Markets,172
+Textile Manufacturing,171
+Paper and Forest Product Manufacturing,168
+IT System Custom Software Development,159
+Gambling Facilities and Casinos,153
+Armed Forces,147
+International Trade and Development,136
+Farming,129
+Outsourcing and Offshoring Consulting,127
+Human Resources,126
+Beverage Manufacturing,125
+"Electric Power Transmission, Control, and Distribution",121
+Market Research,112
+Administrative and Support Services,105
+Leasing Non-residential Real Estate,103
+Professional Training and Coaching,103
+Computer Networking Products,102
+Non-profit Organization Management,99
+Printing Services,99
+Apparel & Fashion,99
+Computer Games,99
+Electric Power Generation,98
+Electrical Equipment Manufacturing,95
+Food and Beverage Retail,93
+Online Audio and Video Media,93
+Consumer Goods,91
+Data Infrastructure and Analytics,91
+Insurance Agencies and Brokerages,87
+Law Enforcement,84
+Translation and Localization,84
+Hospitals,84
+Automotive,80
+Retail Health and Personal Care Products,78
+IT System Data Services,76
+Internet News,75
+Retail Pharmacies,75
+"Agriculture, Construction, Mining Machinery Manufacturing",72
+Religious Institutions,69
+Executive Offices,65
+Biotechnology,64
+"Museums, Historical Sites, and Zoos",64
+HVAC and Refrigeration Equipment Manufacturing,64
+Engines and Power Transmission Equipment Manufacturing,60
+"Health, Wellness & Fitness",60
+Hotels and Motels,58
+IT System Testing and Evaluation,57
+Office Administration,57
+Medical Device,56
+Alternative Medicine,51
+Recreational Facilities,50
+"Glass, Ceramics and Concrete Manufacturing",48
+Motor Vehicle Parts Manufacturing,48
+Retail Motor Vehicles,47
+Repair and Maintenance,47
+Renewable Energy Equipment Manufacturing,46
+Transportation/Trucking/Railroad,45
+Robotics Engineering,45
+Maritime Transportation,45
+Dairy Product Manufacturing,43
+Wholesale Food and Beverage,43
+Food Production,43
+Food & Beverages,43
+Renewable Energy Power Generation,41
+Shipbuilding,41
+"Oil, Gas, and Mining",41
+Internet Publishing,40
+Fundraising,40
+IT System Operations and Maintenance,40
+Musicians,40
+Operations Consulting,38
+Insurance Carriers,38
+Fabricated Metal Products,37
+Tobacco Manufacturing,36
+Rail Transportation,36
+Railroad Equipment Manufacturing,36
+Social Networking Platforms,35
+International Affairs,35
+Public Policy Offices,35
+Building Materials,35
+Military and International Affairs,34
+Performing Arts,34
+Philanthropic Fundraising Services,33
+Writing and Editing,33
+Strategic Management Services,33
+Commercial and Service Industry Machinery Manufacturing,32
+Interior Design,31
+Nursing Homes and Residential Care Facilities,31
+Space Research and Technology,31
+Renewables & Environment,30
+Courts of Law,30
+Retail Building Materials and Garden Equipment,30
+"Air, Water, and Waste Program Management",29
+Defense & Space,29
+Specialty Trade Contractors,29
+Semiconductors,28
+Holding Companies,28
+Photography,28
+Home Health Care Services,28
+"Movies, Videos, and Sound",26
+Agricultural Chemical Manufacturing,26
+Political Organizations,25
+Entertainment,25
+Security Systems Services,25
+Chemical Raw Materials Manufacturing,25
+Mechanical Or Industrial Engineering,25
+Insurance and Employee Benefit Funds,25
+Equipment Rental Services,25
+Sports and Recreation Instruction,24
+"Paint, Coating, and Adhesive Manufacturing",24
+Artists and Writers,23
+Data Security Software Products,23
+Primary Metal Manufacturing,23
+Administration of Justice,22
+Housing and Community Development,22
+Consumer Electronics,22
+Nanotechnology Research,22
+"Retail Appliances, Electrical, and Electronic Equipment",21
+Utilities Administration,20
+IT System Design Services,20
+Retail Furniture and Home Furnishings,20
+Retail Art Supplies,20
+Telephone Call Centers,20
+Graphic Design,19
+Wholesale Import and Export,19
+Fisheries,19
+Apparel Manufacturing,19
+Investment Advice,18
+Office Furniture and Fixtures Manufacturing,18
+Community Development and Urban Planning,17
+Golf Courses and Country Clubs,17
+Think Tanks,16
+IT System Training and Support,16
+Luxury Goods & Jewelry,16
+Plastics and Rubber Product Manufacturing,16
+Wholesale Alcoholic Beverages,16
+Research,15
+Fire Protection,15
+Newspaper Publishing,15
+Metalworking Machinery Manufacturing,14
+Transportation Programs,14
+Metal Treatments,14
+Robot Manufacturing,14
+"Wholesale Appliances, Electrical, and Electronics",13
+Aviation & Aerospace,13
+Audio and Video Equipment Manufacturing,13
+E-learning,13
+IT System Installation and Disposal,13
+Fashion Accessories Manufacturing,12
+"Wholesale Hardware, Plumbing, Heating Equipment",12
+Ground Passenger Transportation,12
+Architectural and Structural Metal Manufacturing,12
+Real Estate and Equipment Rental Services,12
+Surveying and Mapping Services,12
+"Physical, Occupational and Speech Therapists",11
+Natural Gas Distribution,11
+Alternative Dispute Resolution,11
+Industrial Automation,11
+Online and Mail Order Retail,11
+Sports Teams and Clubs,11
+Solar Electric Power Generation,11
+Wood Product Manufacturing,11
+Environmental Quality Programs,11
+School and Employee Bus Services,11
+"Farming, Ranching, Forestry",10
+Economic Programs,10
+Measuring and Control Instrument Manufacturing,10
+Wholesale Furniture and Home Furnishings,10
+"Leisure, Travel & Tourism",10
+Alternative Fuel Vehicle Manufacturing,10
+Landscaping Services,10
+Electric Lighting Equipment Manufacturing,9
+Construction Hardware Manufacturing,9
+Wholesale Motor Vehicles and Parts,9
+Wine & Spirits,9
+Design,9
+Rubber Products Manufacturing,9
+Dentists,9
+Cosmetics,9
+Housing Programs,9
+Climate Data and Analytics,9
+Climate Technology Product Manufacturing,9
+Real Estate Agents and Brokers,9
+Accessible Architecture and Design,9
+Oil and Coal Product Manufacturing,8
+Residential Building Construction,8
+Wholesale Computer Equipment,8
+Community Services,8
+Computer Networking,8
+Wholesale Metals and Minerals,8
+"Claims Adjusting, Actuarial Services",8
+Executive Search Services,8
+Commercial Real Estate,8
+Soap and Cleaning Product Manufacturing,8
+Furniture,8
+Animal Feed Manufacturing,7
+Libraries,7
+Digital Accessibility Services,7
+Forestry and Logging,7
+Wholesale Luxury Goods and Jewelry,7
+Business Intelligence Platforms,7
+Trusts and Estates,7
+Computer Hardware,7
+Meat Products Manufacturing,6
+Funds and Trusts,6
+Loan Brokers,6
+Retail Office Supplies and Gifts,6
+Wholesale Petroleum and Petroleum Products,6
+Vehicle Repair and Maintenance,6
+Consumer Goods Rental,6
+Technical and Vocational Training,6
+Pipeline Transportation,5
+Legislative Offices,5
+Personal Care Services,5
+Retail Books and Printed News,5
+Packaging & Containers,5
+Accommodation and Food Services,5
+Wholesale Chemical and Allied Products,5
+"Water, Waste, Steam, and Air Conditioning Services",5
+Blockchain Services,5
+Communications Equipment Manufacturing,5
+Commercial and Industrial Equipment Rental,5
+Program Development,5
+Wholesale Recyclable Materials,5
+Warehousing,5
+Spring and Wire Product Manufacturing,5
+Sugar and Confectionery Product Manufacturing,5
+Glass Product Manufacturing,5
+Footwear Manufacturing,5
+Fine Art,5
+Wineries,4
+Veterinary,4
+Caterers,4
+Seafood Product Manufacturing,4
+Janitorial Services,4
+Wholesale Apparel and Sewing Supplies,4
+Medical and Diagnostic Laboratories,4
+Retail Recyclable Materials & Used Merchandise,4
+Wholesale Raw Farm Products,4
+Correctional Institutions,4
+Securities and Commodity Exchanges,4
+Animation and Post-production,4
+"Boilers, Tanks, and Shipping Container Manufacturing",3
+Household Services,3
+Desktop Computing Software Products,3
+Magnetic and Optical Media Manufacturing,3
+Performing Arts and Spectator Sports,3
+Museums,3
+Retail Florists,3
+Personal and Laundry Services,3
+Paper & Forest Products,3
+Utility System Construction,3
+Wholesale Machinery,3
+Wind Electric Power Generation,3
+Horticulture,3
+Baked Goods Manufacturing,3
+Turned Products and Fastener Manufacturing,3
+Conservation Programs,3
+"Bed-and-Breakfasts, Hostels, Homestays",3
+Wholesale Footwear,2
+Wholesale Drugs and Sundries,2
+Amusement Parks and Arcades,2
+Retail Musical Instruments,2
+Pension Funds,2
+Nonresidential Building Construction,2
+Online Media,2
+"Metal Valve, Ball, and Roller Manufacturing",2
+Urban Transit Services,2
+Wholesale Photography Equipment and Supplies,2
+Transportation Equipment Manufacturing,2
+Wholesale Paper Products,2
+Credit Intermediation,2
+Mattress and Blinds Manufacturing,2
+Theater Companies,2
+Public Assistance Programs,1
+Abrasives and Nonmetallic Minerals Manufacturing,1
+Waste Treatment and Disposal,1
+Household and Institutional Furniture Manufacturing,1
+Maritime,1
+Collection Agencies,1
+Dairy,1
+Building Equipment Contractors,1
+Zoos and Botanical Gardens,1

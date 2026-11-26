@@ -1,0 +1,16 @@
+location,Average_Salary,Median_Salary,Job_Count
+"San Francisco, CA",138377.11,130770.0,402
+"Seattle, WA",126693.12,125000.0,431
+United States,122857.61,114400.0,2605
+New York City Metropolitan Area,124891.7,111562.5,453
+"New York, NY",123600.64,110000.0,1511
+"Boston, MA",114847.5,105000.0,329
+"Chicago, IL",112837.38,100000.0,464
+"Washington, DC",109907.43,96250.0,300
+"Atlanta, GA",105699.81,95000.0,339
+"Los Angeles, CA",107052.89,93600.0,529
+"Dallas, TX",1911193.86,92000.0,297
+"Houston, TX",1725567.18,85000.0,351
+"San Diego, CA",94477.14,84034.5,388
+"Phoenix, AZ",88158.48,80080.0,300
+"Denver, CO",91058.57,79100.0,407

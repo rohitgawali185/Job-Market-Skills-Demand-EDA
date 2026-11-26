@@ -1,0 +1,367 @@
+industry_name,Job_Count,Average_Salary,Median_Salary
+Oil and Gas,250,2392094.83,96824.0
+Computer Hardware Manufacturing,166,897829.8,138075.0
+Wholesale,144,716636.0,56680.0
+Legal Services,458,545988.67,107500.0
+Law Practice,526,491181.65,110000.0
+Staffing and Recruiting,3064,467966.79,82500.0
+Real Estate Agents and Brokers,2,350000.0,350000.0
+Manufacturing,1264,347418.67,75500.0
+Hospitals and Health Care,4127,321493.53,82160.0
+Food and Beverage Services,606,265322.91,56680.0
+Animation and Post-production,1,257500.0,257500.0
+Capital Markets,84,232568.57,160000.0
+"Movies, Videos, and Sound",18,229804.27,150000.0
+IT Services and IT Consulting,2459,215922.09,114300.0
+Insurance,949,212382.33,87500.0
+Software Development,1709,202370.81,135200.0
+Alternative Dispute Resolution,7,201000.0,220000.0
+E-learning,2,197600.0,197600.0
+Climate Technology Product Manufacturing,5,180000.0,98000.0
+Transportation Equipment Manufacturing,1,179680.0,179680.0
+Space Research and Technology,16,171611.25,179350.0
+Automotive,13,169439.69,150000.0
+Blockchain Services,2,168750.0,168750.0
+Executive Search Services,7,168502.86,114400.0
+Securities and Commodity Exchanges,3,168333.33,175000.0
+Market Research,46,160524.09,101000.0
+Internet News,19,156727.89,139500.0
+Residential Building Construction,3,154166.67,137500.0
+Rail Transportation,14,153021.11,140629.0
+Biotechnology,17,152899.56,134400.0
+"Technology, Information and Internet",585,152468.36,145500.0
+Research,6,152429.3,122691.0
+Trusts and Estates,4,148750.0,150000.0
+Renewable Energy Power Generation,11,145156.18,140000.0
+Computer Networking Products,58,143919.48,151325.0
+Rubber Products Manufacturing,1,143000.0,143000.0
+Computers and Electronics Manufacturing,115,142684.92,128960.0
+Venture Capital and Private Equity Principals,103,140964.85,125000.0
+Computer and Network Security,243,138156.87,130000.0
+Specialty Trade Contractors,10,135866.2,82500.0
+Wholesale Machinery,3,134166.67,140000.0
+Electric Power Generation,40,133755.27,127500.0
+Loan Brokers,4,133505.0,147800.0
+Information Services,362,132644.85,128705.0
+IT System Operations and Maintenance,23,132571.83,114400.0
+Robot Manufacturing,3,131666.67,83200.0
+Ground Passenger Transportation,10,130928.55,114174.0
+Investment Management,306,130773.19,110000.0
+IT System Design Services,6,130541.42,145600.0
+Internet Marketplace Platforms,78,130318.52,125625.0
+Magnetic and Optical Media Manufacturing,1,130000.0,130000.0
+Semiconductor Manufacturing,153,129980.94,130000.0
+Insurance and Employee Benefit Funds,8,129060.0,108680.0
+Computer Games,42,128367.03,128505.0
+Wind Electric Power Generation,3,128333.33,135000.0
+Chemical Manufacturing,266,127842.39,73346.5
+Seafood Product Manufacturing,2,127750.0,127750.0
+Semiconductors,2,127625.0,127625.0
+Conservation Programs,2,127500.0,127500.0
+Renewable Energy Semiconductor Manufacturing,58,127147.57,132500.0
+Funds and Trusts,2,126922.0,126922.0
+Courts of Law,20,126652.48,135000.0
+"Oil, Gas, and Mining",15,125803.33,111350.0
+Defense and Space Manufacturing,394,125107.95,120732.5
+Medical and Diagnostic Laboratories,1,125000.0,125000.0
+Operations Consulting,20,124260.61,109719.0
+Biotechnology Research,701,124255.95,112500.0
+Administration of Justice,17,123496.42,121081.38
+Internet Publishing,13,123467.12,123649.5
+Investment Banking,317,123405.58,117500.0
+Wireless Services,68,122976.63,127750.0
+Investment Advice,10,122235.76,95000.0
+Industrial Automation,2,122200.0,122200.0
+Robotics Engineering,14,122107.66,107500.0
+IT System Custom Software Development,61,121504.93,120000.0
+Solar Electric Power Generation,4,121290.0,116600.0
+"Technology, Information and Media",461,120917.45,117520.0
+Computer Hardware,1,120000.0,120000.0
+Military and International Affairs,11,119778.24,120000.0
+Retail Health and Personal Care Products,32,118879.03,103750.0
+Alternative Fuel Vehicle Manufacturing,7,118640.0,81120.0
+Nanotechnology Research,9,118292.21,95679.5
+Pharmaceutical Manufacturing,738,117989.44,105000.0
+Design,2,117900.0,117900.0
+Services for Renewable Energy,147,117688.58,112500.0
+IT System Testing and Evaluation,10,117676.0,102000.0
+Online Audio and Video Media,36,117290.85,98000.0
+Renewables & Environment,9,116669.69,86278.4
+Natural Gas Distribution,7,116185.79,130000.0
+Wholesale Raw Farm Products,2,115937.5,115937.5
+Financial Services,2461,115905.24,105000.0
+Entertainment Providers,352,115387.32,97500.0
+Renewable Energy Equipment Manufacturing,11,115000.0,109200.0
+Research Services,278,114413.39,94250.0
+Amusement Parks and Arcades,2,113883.2,113883.2
+Business Consulting and Services,610,113556.3,102500.0
+Aviation & Aerospace,3,113531.33,115000.0
+Engines and Power Transmission Equipment Manufacturing,18,113166.82,101170.0
+Retail Building Materials and Garden Equipment,3,112500.0,95000.0
+Utilities Administration,11,112438.14,99580.0
+IT System Data Services,23,112133.61,97284.0
+Philanthropic Fundraising Services,19,111197.11,90000.0
+Data Infrastructure and Analytics,39,110838.17,88400.0
+Technical and Vocational Training,4,110505.0,96050.0
+Graphic Design,9,110466.67,101500.0
+Transportation Programs,8,110261.61,114700.0
+Engineering Services,213,109884.68,107500.0
+Law Enforcement,30,109766.56,109716.08
+Civil Engineering,337,109107.41,106740.0
+Insurance Agencies and Brokerages,38,108457.26,93000.0
+Executive Offices,12,105160.0,91000.0
+Architecture and Planning,164,105137.04,100000.0
+"Electric Power Transmission, Control, and Distribution",59,105030.14,100000.0
+Wholesale Petroleum and Petroleum Products,1,105000.0,105000.0
+Chemical Raw Materials Manufacturing,12,104951.67,112500.0
+Banking,1099,104923.06,94177.02
+Soap and Cleaning Product Manufacturing,3,104833.33,101000.0
+Human Resources,20,104504.78,108250.0
+Computer Networking,1,104500.0,104500.0
+Community Development and Urban Planning,10,104467.2,110912.25
+Aviation and Aerospace Component Manufacturing,304,104354.47,98280.0
+Building Construction,118,104267.32,105000.0
+Environmental Quality Programs,7,104242.86,102500.0
+Defense & Space,3,104112.5,106937.5
+Insurance Carriers,15,104095.37,85000.0
+Program Development,1,104000.0,104000.0
+Design Services,137,103893.81,100175.0
+"Air, Water, and Waste Program Management",17,103796.89,110000.0
+Hotels and Motels,30,103347.2,78750.0
+Professional Services,137,103256.72,95000.0
+Utilities,363,103087.69,99840.0
+Medical Practices,292,102300.12,80000.0
+Mining,42,102219.79,101900.0
+Telecommunications,456,102205.91,90287.5
+Office Furniture and Fixtures Manufacturing,5,102128.0,90000.0
+Public Health,119,101848.62,95305.0
+Pipeline Transportation,4,101200.0,100900.0
+Leasing Non-residential Real Estate,31,101074.13,87500.0
+Public Safety,110,100991.92,98917.0
+Strategic Management Services,14,100581.11,95737.75
+Housing and Community Development,12,100545.67,88750.0
+Construction,1054,100488.16,97500.0
+Automation Machinery Manufacturing,159,100003.32,91350.0
+Medical Equipment Manufacturing,576,99872.25,90000.0
+International Affairs,6,99793.17,106800.0
+"Paint, Coating, and Adhesive Manufacturing",9,99657.78,65000.0
+Broadcast Media Production and Distribution,122,99609.42,81250.0
+Fashion Accessories Manufacturing,7,99188.57,72800.0
+Accounting,830,98802.26,89995.6
+Equipment Rental Services,6,98750.0,90000.0
+Media Production,82,98610.07,83350.0
+Information Technology & Services,73,98594.6,100000.0
+Airlines and Aviation,138,98137.04,92500.0
+Measuring and Control Instrument Manufacturing,6,98073.33,82970.0
+Think Tanks,6,97758.33,92925.0
+Railroad Equipment Manufacturing,7,97686.4,72498.4
+Correctional Institutions,3,97666.67,98800.0
+Online and Mail Order Retail,3,97526.67,100880.0
+Economic Programs,5,97465.0,95305.0
+Wholesale Food and Beverage,24,97380.0,88050.0
+Government Relations Services,92,97203.39,88948.04
+Performing Arts and Spectator Sports,3,96666.67,70000.0
+HVAC and Refrigeration Equipment Manufacturing,38,96428.42,92500.0
+Retail Office Supplies and Gifts,3,96280.0,99840.0
+Social Networking Platforms,17,96216.0,75000.0
+Advertising Services,539,96118.31,79040.0
+Wholesale Furniture and Home Furnishings,4,95970.0,80000.0
+"Water, Waste, Steam, and Air Conditioning Services",3,95833.33,100000.0
+Wholesale Chemical and Allied Products,3,95708.33,105000.0
+Religious Institutions,12,95633.88,82500.0
+"Appliances, Electrical, and Electronics Manufacturing",361,95362.25,83200.0
+Construction Hardware Manufacturing,8,95237.5,97200.0
+Food and Beverage Retail,44,95033.95,95000.0
+Agricultural Chemical Manufacturing,9,94496.11,105505.0
+Dairy Product Manufacturing,10,94485.0,80000.0
+Metalworking Machinery Manufacturing,10,94392.0,87500.0
+Fundraising,25,94248.8,80000.0
+Wholesale Photography Equipment and Supplies,2,94130.0,94130.0
+Commercial and Service Industry Machinery Manufacturing,12,94119.17,90000.0
+Motor Vehicle Parts Manufacturing,21,93965.71,93600.0
+Plastics and Rubber Product Manufacturing,4,93125.0,86250.0
+"Agriculture, Construction, Mining Machinery Manufacturing",40,93063.72,90000.0
+Nursing Homes and Residential Care Facilities,16,92929.5,91700.0
+Tobacco Manufacturing,13,92904.23,85250.0
+Oil and Coal Product Manufacturing,4,92500.0,92500.0
+Retail Recyclable Materials & Used Merchandise,2,92500.0,92500.0
+"Farming, Ranching, Forestry",8,92412.19,90927.5
+Medical Device,18,92409.17,86775.0
+Education,95,92402.48,85000.0
+Mental Health Care,287,92382.01,75000.0
+Human Resources Services,232,92041.62,80000.0
+Retail Motor Vehicles,14,91822.86,84100.0
+Health and Human Services,166,90949.62,80071.2
+Hospitals,41,90735.4,85280.0
+Audio and Video Equipment Manufacturing,8,90707.5,87500.0
+Business Intelligence Platforms,2,90500.0,90500.0
+Wholesale Apparel and Sewing Supplies,3,90333.33,85000.0
+Wood Product Manufacturing,4,90076.4,67040.0
+Gambling Facilities and Casinos,35,89769.73,79750.0
+Real Estate,652,89601.4,73250.0
+Primary Metal Manufacturing,12,89583.33,81600.0
+Public Policy Offices,24,89421.53,83750.0
+Wholesale Metals and Minerals,4,89375.0,86250.0
+Meat Products Manufacturing,5,88600.0,85500.0
+Transportation/Trucking/Railroad,13,88391.49,57449.6
+"Glass, Ceramics and Concrete Manufacturing",14,88365.83,81250.0
+Plastics Manufacturing,35,88113.41,82500.0
+Community Services,4,88091.5,87933.0
+Apparel Manufacturing,8,87743.5,83750.0
+Professional Training and Coaching,31,87713.61,75000.0
+Beverage Manufacturing,32,87674.56,84250.0
+Communications Equipment Manufacturing,2,87530.0,87530.0
+Wholesale Alcoholic Beverages,4,87460.0,72870.0
+Farming,39,87328.12,76960.0
+Electrical Equipment Manufacturing,44,87265.03,85350.0
+IT System Installation and Disposal,7,87012.34,60000.0
+Landscaping Services,6,86933.33,82500.0
+Fabricated Metal Products,20,86835.96,82500.0
+Maritime Transportation,10,86493.75,80000.0
+Writing and Editing,12,85838.33,97500.0
+Retail Pharmacies,16,85765.62,63990.0
+Digital Accessibility Services,4,85755.0,97760.0
+Musicians,15,85415.47,71500.0
+Fire Protection,5,85335.53,72800.0
+Accessible Architecture and Design,3,85333.33,105000.0
+Surveying and Mapping Services,7,85046.64,102500.0
+Museums,3,85000.0,70000.0
+Glass Product Manufacturing,3,85000.0,110000.0
+Consumer Electronics,1,85000.0,85000.0
+Marketing Services,214,83829.51,71880.0
+Wine & Spirits,5,83736.0,85000.0
+Government Administration,724,83117.36,74997.2
+Sporting Goods Manufacturing,44,82994.33,71000.0
+Industrial Machinery Manufacturing,408,82988.59,75000.0
+Warehousing and Storage,60,82806.97,76250.0
+Newspaper Publishing,6,82690.0,53750.0
+Wholesale Footwear,1,82500.0,82500.0
+Veterinary Services,173,82475.15,49920.0
+Spectator Sports,47,82291.74,70000.0
+International Trade and Development,27,82112.49,59280.0
+Consumer Services,251,81989.62,69000.0
+Motor Vehicle Manufacturing,349,81965.42,75000.0
+Shipbuilding,9,81919.02,76585.6
+Personal Care Product Manufacturing,125,81674.2,70000.0
+Personal and Laundry Services,2,81250.0,81250.0
+Urban Transit Services,2,81033.3,81033.3
+Wellness and Fitness Services,490,80004.09,69175.6
+Environmental Services,313,79504.1,72500.0
+Interior Design,11,79474.55,69680.0
+Paper and Forest Product Manufacturing,59,79468.25,70500.0
+Primary and Secondary Education,133,79467.39,72500.0
+Retail Furniture and Home Furnishings,5,79280.5,82500.0
+Travel Arrangements,118,79205.06,58250.4
+Sports Teams and Clubs,6,78930.0,70150.0
+Education Management,49,78745.85,71500.0
+Packaging and Containers Manufacturing,157,78477.29,66393.6
+"Boilers, Tanks, and Shipping Container Manufacturing",3,78360.0,75000.0
+Recreational Facilities,10,77988.8,70000.0
+Repair and Maintenance,24,77986.1,76552.0
+E-Learning Providers,55,77686.3,73000.0
+"Wholesale Appliances, Electrical, and Electronics",5,77631.4,80000.0
+Household Services,1,77500.0,77500.0
+Wholesale Import and Export,5,77320.0,75000.0
+Wholesale Recyclable Materials,3,77306.67,63440.0
+Data Security Software Products,12,76495.0,63700.0
+Food and Beverage Manufacturing,471,75796.56,63000.0
+Civic and Social Organizations,81,75603.32,58500.0
+Machinery Manufacturing,123,75441.13,72800.0
+Non-profit Organizations,672,75018.05,64750.0
+Warehousing,1,75000.0,75000.0
+Golf Courses and Country Clubs,6,74766.67,72500.0
+Retail Apparel and Fashion,317,74604.89,65000.0
+"Wholesale Hardware, Plumbing, Heating Equipment",5,74500.0,75000.0
+Libraries,3,74324.42,79018.4
+Forestry and Logging,6,74249.87,75555.75
+Electric Lighting Equipment Manufacturing,5,74218.08,60000.0
+Photography,3,73586.67,70000.0
+Book and Periodical Publishing,52,73554.68,60910.0
+Caterers,3,73100.0,57500.0
+"Museums, Historical Sites, and Zoos",26,72756.47,62500.0
+Retail Office Equipment,78,72740.48,58240.0
+Wholesale Luxury Goods and Jewelry,5,72080.0,62400.0
+Textile Manufacturing,38,71711.98,65000.0
+Wholesale Building Materials,181,71522.91,59664.8
+"Physical, Occupational and Speech Therapists",3,71500.0,67500.0
+Restaurants,228,71459.54,57350.0
+"Transportation, Logistics, Supply Chain and Storage",501,71220.79,57500.0
+Retail Luxury Goods and Jewelry,105,71058.95,62400.0
+Public Relations and Communications Services,93,70426.13,56160.0
+Theater Companies,2,70000.0,70000.0
+Food & Beverages,13,69359.23,60000.0
+"Health, Wellness & Fitness",19,69354.74,70000.0
+Political Organizations,11,69158.24,62400.0
+Legislative Offices,4,68703.5,47670.0
+Truck Transportation,261,68702.64,58500.0
+Higher Education,582,68689.55,60988.61
+Individual and Family Services,164,68453.38,59750.0
+Climate Data and Analytics,4,68325.4,54938.0
+Outsourcing and Offshoring Consulting,34,68278.4,52980.0
+Hospitality,730,68249.31,54115.0
+Architectural and Structural Metal Manufacturing,3,67363.73,58240.0
+Fisheries,5,66555.2,47476.0
+Events Services,68,66368.89,63250.0
+Retail Books and Printed News,2,66250.0,66250.0
+Translation and Localization,8,65995.1,55000.0
+Entertainment,12,65953.97,56680.0
+Cosmetics,3,65573.33,53040.0
+Home Health Care Services,4,65440.0,53920.0
+Facilities Services,209,65361.58,55000.0
+Wineries,2,65052.5,65052.5
+Consumer Goods,18,65007.07,54600.4
+Sugar and Confectionery Product Manufacturing,1,65000.0,65000.0
+Furniture and Home Furnishings Manufacturing,64,64643.19,52250.0
+Baked Goods Manufacturing,2,64600.0,64600.0
+Metal Treatments,6,63823.33,50960.0
+Non-profit Organization Management,39,63078.72,50000.0
+Furniture,3,62733.33,60162.5
+Security and Investigations,158,62270.3,48526.4
+Mechanical Or Industrial Engineering,6,61366.67,62500.0
+Education Administration Programs,221,61099.17,59000.0
+Food Production,9,60531.38,61360.0
+Luxury Goods & Jewelry,6,60293.33,54080.0
+"Claims Adjusting, Actuarial Services",2,59760.0,59760.0
+Printing Services,29,59043.98,52850.0
+Performing Arts,13,58900.0,57200.0
+Holding Companies,4,58245.0,61000.0
+Housing Programs,3,58016.0,55000.0
+Business Content,45,57856.78,46500.0
+IT System Training and Support,6,57763.33,54600.0
+"Retail Appliances, Electrical, and Electronic Equipment",8,57712.5,49920.0
+Desktop Computing Software Products,1,57500.0,57500.0
+Office Administration,40,57453.14,49108.8
+Alternative Medicine,10,57206.0,38480.0
+Utility System Construction,1,57200.0,57200.0
+Administrative and Support Services,57,57137.26,49878.4
+Fine Art,2,56500.0,56500.0
+Security Systems Services,1,56160.0,56160.0
+Spring and Wire Product Manufacturing,2,55900.0,55900.0
+"Leisure, Travel & Tourism",3,55673.33,57720.0
+Wholesale Computer Equipment,1,55000.0,55000.0
+Retail,1932,54814.77,41548.0
+Freight and Package Transportation,107,53890.28,40000.0
+Telephone Call Centers,10,51504.65,39520.0
+Retail Groceries,86,50260.86,40898.0
+Accommodation and Food Services,1,50000.0,50000.0
+Dentists,3,49920.0,49920.0
+Artists and Writers,4,49400.0,45700.0
+Retail Florists,2,48880.0,48880.0
+Wholesale Motor Vehicles and Parts,1,48880.0,48880.0
+Real Estate and Equipment Rental Services,6,47249.72,51802.4
+Vehicle Repair and Maintenance,2,46800.0,46800.0
+Building Materials,7,46025.14,41600.0
+Apparel & Fashion,21,45930.52,41600.0
+Household and Institutional Furniture Manufacturing,1,45760.0,45760.0
+Retail Art Supplies,7,45462.86,38480.0
+School and Employee Bus Services,4,44540.6,36041.2
+Personal Care Services,4,41880.0,44720.0
+Mattress and Blinds Manufacturing,2,41281.25,41281.25
+Veterinary,2,39370.0,39370.0
+Commercial Real Estate,3,39176.33,47500.0
+Packaging & Containers,2,39000.0,39000.0
+Paper & Forest Products,1,38480.0,38480.0
+Janitorial Services,1,36400.0,36400.0
+Animal Feed Manufacturing,1,36400.0,36400.0
+Armed Forces,34,35288.39,22.99
+Sports and Recreation Instruction,3,28790.83,28800.0

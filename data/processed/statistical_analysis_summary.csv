@@ -1,0 +1,4 @@
+Analysis,Status,Output_File
+Correlation Analysis,Completed,correlation_analysis.csv
+One-Way ANOVA,Completed,salary_experience_anova.csv
+Experience-wise Salary Analysis,Completed,experience_salary_summary.csv

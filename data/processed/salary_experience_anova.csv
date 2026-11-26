@@ -1,0 +1,5 @@
+Metric,Value,Interpretation
+Number of Experience Groups,6.0,Experience categories included in the test
+F-Statistic,1.9909595025996636,ANOVA test statistic
+P-Value,0.07656187223838451,Probability value
+Significance Level,0.05,P-value below 0.05 indicates statistical significance
